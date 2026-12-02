@@ -34,6 +34,9 @@ cofres y logros.
   - **AUTO** (botón en partida, se activa y desactiva): aprende las mejoras al subir de nivel **sin pausar**; prioriza
     subir lo que ya tienes y los objetos que piden tus evoluciones. Los cofres se recogen solos y avisan qué traían.
   - **Saltar animaciones:** la ruleta de los cofres se resuelve al instante y la evolución dura menos.
+  - **Efectos KanaWorks** (`port/efectos.js`, Opciones → PORT): destello del elemento de tu personaje en los críticos,
+    rayo al llegar un jefe, explosión al derrotarlo, columna de luz al subir de nivel y aura al evolucionar o activar un Gear.
+    Modos: Completo, Solo jefes y Gears, Apagados.
   - **Contador de FPS** y **daño por segundo** en vivo junto al de críticos.
   - **Flechas** en el borde de la pantalla hacia el jefe y los cofres (con la distancia).
   - **Desafío diario:** misma isla, personaje y clima para todos cada día (aunque no estén desbloqueados), marca del día,
@@ -80,4 +83,5 @@ cofres y logros.
 
 - **One Piece: Grand Line Survivor:** PXVLO (fan game no oficial y sin ánimo de lucro) — https://pxvlo.itch.io/one-piece-survivor
 - Fuentes Pirata One y Bangers: SIL Open Font License.
+- Efectos visuales: KanaWorks_AI (@KanaWorks_AI) — https://github.com/kanaworksai-hue/kanaworks-sakuga-vfx, usados con permiso del autor (pasados a pixel con `tools/vfx_pixel.py`).
 - One Piece © Eiichiro Oda / Shueisha / Toei Animation. Este port no es oficial y no tiene ánimo de lucro.

@@ -9,7 +9,7 @@
   'use strict';
   var KEY = 'op_port_opts';
   var DEF = { critRojo: true, critCont: true, critMarca: true, fps: 0, joy: 'flotante', joyTam: 'normal', joyZona: 10,
-    vibra: true, mini: true, carga: true, auto: false, saltar: false, fpsCont: true, dps: true, flechas: true, musBat: 'battle', musMenu: 'menu' };
+    vibra: true, mini: true, carga: true, auto: false, saltar: false, fpsCont: true, dps: true, flechas: true, musBat: 'battle', musMenu: 'menu', vfx: 'completo' };
   var O = {};
   try { O = Object.assign({}, DEF, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { O = Object.assign({}, DEF); }
   function guardar() { try { localStorage.setItem(KEY, JSON.stringify(O)); } catch (e) { /* nada */ } aplicar(); }
@@ -62,6 +62,7 @@
     ['tog', 'auto', 'Auto-aprender', 'elige las mejoras sin pausar (botón AUTO en partida)', 'up'],
     ['tog', 'saltar', 'Saltar animaciones', 'ruleta de cofres y evoluciones', 'fastforward'],
     ['tog', 'dps', 'Daño por segundo en vivo', '', 'power'],
+    ['sel', 'vfx', 'Efectos KanaWorks', [['completo', 'Completo'], ['jefes', 'Solo jefes y Gears'], ['no', 'Apagados']], 'power'],
     ['tog', 'fpsCont', 'Contador de FPS', '', 'gauge'],
     ['sel', 'musBat', 'Música de batalla', [['battle', 'Batalla'], ['menu', 'La del menú'], ['alterna', 'Alternar en cada partida']], 'sound'],
     ['sel', 'musMenu', 'Música del menú', [['menu', 'Menú'], ['battle', 'La de batalla']], 'sound'],
